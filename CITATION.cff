@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it using the metadata below."
+title: "Code, figures and result files for: Classification of power quality disturbances using wavelet features and machine learning"
+type: software
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/<your-username>/pq-wavelet-classification"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+authors:
+  - family-names: Habor
+    given-names: "M. C."
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+  - family-names: Beremeh
+    given-names: "Ruby Chinyere"
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+  - family-names: Hassan
+    given-names: Ismaila
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+  - family-names: Abubakar
+    given-names: Sani
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+  - family-names: Aliyu
+    given-names: "Aliyu Muhammad"
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+  - family-names: Suleiman
+    given-names: Mahmud
+    affiliation: "Department of Electrical and Electronic Engineering, Nigerian Defence Academy, Kaduna, Nigeria"
+keywords:
+  - power quality
+  - wavelet transform
+  - disturbance classification
+  - machine learning
+  - noise
