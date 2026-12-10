@@ -1,7 +1,7 @@
 # Classification of Power Quality Disturbances Using Wavelet Features and Machine Learning
 
 Code, figures and result files for the paper of the same name by M. C. Habor,
-R. C. Beremeh, I. Hassan, S. Abubakar, A. M. Aliyu and M. Suleiman
+R. C. Beremeh, I. Hassan, S. Abubakar and M. Suleiman
 (Department of Electrical and Electronic Engineering, Nigerian Defence Academy,
 Kaduna, Nigeria).
 
